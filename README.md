@@ -6,7 +6,6 @@ Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM) con una sólida b
 ## 🎓 Estudios actuales
 - **CFGS DAM** (Desarrollo de Aplicaciones Multiplataforma) — Barcelona
 - Curso actual: 2º DAM (Desarrollando el TFG)
-- Continuidad: DAW (Doble titulación)
 
 ## 🎯 Intereses técnicos
 - Desarrollo Backend y Data Engineering (Java, Spring Boot)
